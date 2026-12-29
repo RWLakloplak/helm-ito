@@ -1,0 +1,30 @@
+wait 800
+master 4096
+turn PRESET 1
+wait 1300
+tap FX
+wait 900
+wav tree.wav
+key 9 down 90
+film 8
+turn K2 40
+film 8
+key 9 up
+key 14 down 90
+turn K3 40
+film 8
+turn K4 40
+film 8
+key 14 up
+key 7 down 90
+turn K1 1
+film 7
+turn K1 1
+film 7
+turn K1 1
+film 7
+tap HOME
+film 14
+key 7 up
+film 4
+wavstop

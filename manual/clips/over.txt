@@ -1,0 +1,33 @@
+wait 800
+master 4096
+turn PRESET 1
+wait 1300
+tap FX
+wait 40
+tap FX
+wait 40
+tap FX
+wait 40
+tap FX
+wait 40
+turn K4 30
+wait 200
+wav over.wav
+key 9 down 110
+film 4
+key 9 up
+turn K2 30
+film 7
+turn K2 1
+film 3
+turn K2 3
+film 3
+turn K2 3
+film 3
+turn K2 3
+film 3
+turn K2 3
+film 40
+turn K2 -8
+film 16
+wavstop

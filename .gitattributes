@@ -1,0 +1,5 @@
+# the build runs in Linux: a script with Windows line ends would not start there
+* text=auto eol=lf
+*.png binary
+*.gif binary
+*.wav binary

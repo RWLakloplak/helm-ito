@@ -1,0 +1,11 @@
+Helm & Ito is licensed under the Mozilla Public License 2.0 (LICENSE).
+
+The built firmware (helm-ito.fwsc) also contains:
+- fm1-base and felucca-bsp, MPL-2.0. Source: https://github.com/charlesvestal/fm1-base at commit
+  7bc43d485ee4bc3e2735f05beab88d5e897e4940, and https://github.com/hugelton/felucca-bsp as that commit pins it.
+  Who made what: CREDITS.md and LICENSING.md there.
+- Files from JieLi's AC79 SDK that every FM-1 package needs, Copyright (c) Zhuhai Jieli Technology Co., Ltd.,
+  Apache-2.0 (LICENSE-Apache-2.0.txt).
+- Barlow Semi Condensed, by The Barlow Project Authors, SIL Open Font License 1.1.
+
+Not made or approved by M-VAVE or Image-Line. FM-1 and Sakura are names of their owners' products.

@@ -1,0 +1,126 @@
+# the gesture knobs: a push glides on and comes to rest; turning back catches it; p90..p93 HAND MATTER WIND FRAY
+wait 800
+turn PRESET 1
+wait 1300
+expect page 0
+turn K1 6 40
+expect p90 <30
+shot flow1.png
+wait 900
+expect p90 >12
+expect p90 <45
+turn K1 25 15
+wait 200
+expect p90 >60
+turn K1 60 10
+wait 1200
+expect p90 >110
+turn K1 -1
+turn K1 -8 30
+wait 1200
+expect p90 <115
+expect p90 >60
+# SEL held: by ones, no glide
+press SEL
+turn K3 5
+wait 400
+release SEL
+expect p92 19
+expect page 0
+# bowed for as long as it is held, and the bow leaves it after
+key 9 down 100
+wait 1500
+expect bow >30
+peakreset
+wait 400
+expect peak_db_min -30
+shot bowhand.png
+key 9 up
+wait 700
+expect bow 0
+wait 6000
+expect voices 0
+# the season
+turn K2 -40 12
+wait 900
+key 3 down 90
+key 10 down 90
+key 15 down 90
+wait 300
+shot moss.png
+turn K2 80 8
+wait 1300
+shot ice.png
+key 3 up
+key 10 up
+key 15 up
+expect tears 0
+# HOME grows another; SEL with HOME undoes it
+tap HOME
+wait 60
+expect grown 1
+expect dirty 1
+wait 1400
+key 6 down 90
+wait 200
+shot grown.png
+key 6 up
+press SEL
+tap HOME
+release SEL
+wait 60
+expect grown 0
+expect page 0
+wait 3000
+# whole: nothing tears. FRAY up: it does, and stays within full scale
+turn K4 70 10
+wait 1000
+key 5 down 100
+key 12 down 100
+wait 2500
+expect tears >4
+shot torn.png
+wait 90
+shot torn1.png
+wait 90
+shot torn2.png
+wait 90
+shot torn3.png
+wait 90
+shot torn4.png
+wait 90
+shot torn5.png
+wait 90
+shot torn6.png
+wait 90
+shot torn7.png
+key 5 up
+key 12 up
+wait 7000
+expect voices 0
+# a memory from before the gestures: its sound is still there, its gestures at rest
+expect oldstore 1
+reboot
+wait 900
+expect preset 10
+expect used3 1
+expect p0 5
+expect p89 30
+expect p90 0
+expect p91 64
+expect p93 0
+expect p98 0
+expect len 8
+# and from before the hands: the old arpeggiator has become a hand
+expect oldstore2 1
+reboot
+wait 900
+expect preset 10
+expect used3 1
+expect p0 5
+expect p93 50
+expect p82 1
+expect p94 0
+expect p95 64
+expect p98 0
+expect p104 64

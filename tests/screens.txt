@@ -1,0 +1,120 @@
+# every page, with a sound going on
+wait 800
+turn PRESET 1
+wait 1300
+key 7 down 100
+wait 120
+tap EDIT
+wait 60
+shot touch.png
+tap SEL
+wait 60
+shot string1.png
+tap SEL
+wait 60
+tap SEL
+wait 60
+tap SEL
+wait 60
+turn K2 20
+wait 100
+shot pickup.png
+tap ENV
+wait 60
+tap ENV
+wait 500
+shot env.png
+key 7 up
+key 9 down 100
+tap LFO
+wait 60
+shot lfo.png
+tap LFO
+wait 60
+turn K1 10
+turn K2 -10
+turn K3 14
+wait 200
+shot split.png
+tap LFO
+wait 60
+turn K2 1
+turn K3 14
+turn K4 1
+wait 60
+shot matrix.png
+tap FX
+wait 60
+key 9 up
+key 4 down 110
+wait 80
+shot body.png
+tap FX
+wait 60
+turn K1 2
+turn K4 10
+wait 60
+shot res.png
+tap FX
+wait 60
+turn K4 20
+wait 60
+key 4 up
+key 6 down 110
+wait 60
+shot chorus.png
+tap FX
+wait 60
+turn K4 24
+wait 40
+key 6 up
+key 8 down 110
+wait 600
+shot delay.png
+tap FX
+wait 60
+turn K4 24
+key 8 up
+key 11 down 110
+wait 200
+shot reverb.png
+key 11 up
+tap GLO
+wait 100
+shot out.png
+# a full piano: from its lowest key to its highest, the far ones further back
+tap HOME
+wait 2500
+midi 90 15 60
+midi 90 21 60
+midi 90 2D 60
+midi 90 3C 60
+midi 90 48 60
+midi 90 54 60
+midi 90 60 60
+midi 90 6C 60
+wait 250
+shot piano.png
+midi B0 7B 00
+wait 3000
+midi 90 33 70
+midi 90 2F 70
+midi 90 2A 70
+midi 90 25 70
+midi 90 51 70
+midi 90 56 70
+midi 90 5C 70
+midi 90 62 70
+wait 250
+shot piano2.png
+midi B0 7B 00
+# held, turned, let go: only a look
+wait 1000
+press FX
+wait 100
+turn K1 1
+wait 300
+shot peek.png
+release FX
+wait 60
+expect page 0

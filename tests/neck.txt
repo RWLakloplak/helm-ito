@@ -1,0 +1,57 @@
+# four strings, played with more keys than that; and saved sounds from before there was a neck
+wait 800
+turn PRESET 1
+wait 1300
+expect p114 7
+tap SEL
+wait 40
+tap SEL
+wait 40
+tap SEL
+wait 40
+tap SEL
+wait 40
+tap SEL
+wait 40
+expect page 7
+turn K1 -4
+wait 60
+expect p114 3
+key 2 down 100
+key 7 down 90
+key 12 down 100
+key 17 down 90
+wait 200
+expect voices 4
+shot neck4.png
+key 14 down 100
+wait 400
+expect voices 4
+expect held 4
+shot neck_bent.png
+tap HOME
+wait 300
+shot home_bent.png
+key 14 up
+wait 400
+expect voices 4
+expect held 4
+key 2 up
+key 7 up
+key 12 up
+key 17 up
+wait 7000
+expect voices 0
+# from before the neck: the old sounds are free of it
+expect oldstore4 1
+reboot
+wait 900
+turn PRESET 30
+turn PRESET -13
+wait 1300
+expect used3 1
+expect p0 5
+expect p113 30
+expect p114 7
+expect p115 62
+expect p116 0

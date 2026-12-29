@@ -1,0 +1,16 @@
+wait 800
+master 4096
+turn PRESET 4
+wait 1300
+wav lean.wav
+key 7 down 90
+film 14
+key 7 up
+key 7 down 90 40
+film 8
+key 7 up
+key 7 down 90 100
+film 26
+key 7 up
+film 10
+wavstop

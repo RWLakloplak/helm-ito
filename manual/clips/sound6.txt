@@ -1,0 +1,18 @@
+wait 800
+master 4096
+turn PRESET 6
+wait 1300
+wav sound6.wav
+key 4 down 100
+wait 330
+key 11 down 94
+wait 330
+key 19 down 88
+wait 330
+wait 2600
+shot sound6.png
+key 4 up
+key 11 up
+key 19 up
+wait 900
+wavstop

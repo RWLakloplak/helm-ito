@@ -1,0 +1,144 @@
+# Helm & Ito in the simulator: the panel, the voices, the memory
+wait 800
+turn PRESET 1
+wait 1300
+expect page 0
+expect voices 0
+expect petals 0
+shot rest.png
+# a key: a voice, petals off the string, a note out over USB, sound
+key 7 down 110
+wait 60
+expect voices 1
+expect petals >4
+expect midi_out 1
+shot play1.png
+key 11 down 90
+key 14 down 70
+wait 150
+expect voices 3
+expect peak_db_min -30
+shot play3.png
+key 7 up
+key 11 up
+key 14 up
+# with the keys up the strings damp out, and so does the screen
+wait 6000
+expect voices 0
+expect petals 0
+# more keys than voices: never more than eight
+key 0 down 80
+key 2 down 80
+key 4 down 80
+key 6 down 80
+key 7 down 80
+key 9 down 80
+key 11 down 80
+key 12 down 80
+key 14 down 80
+key 16 down 80
+wait 200
+expect voices 8
+shot play8.png
+key 0 up
+key 2 up
+key 4 up
+key 6 up
+key 7 up
+key 9 up
+key 11 up
+key 12 up
+key 14 up
+key 16 up
+wait 5000
+expect voices 0
+# knobs: K1 on TOUCH is parameter 0, by its step, and the sound counts as changed; a slow turn goes by ones
+tap EDIT
+wait 40
+turn K1 1
+wait 300
+expect p0 15
+turn K1 4
+wait 40
+expect p0 25
+expect dirty 1
+# PRESET, then save it as your own and find it after a restart
+turn PRESET 3
+wait 40
+expect preset 4
+expect dirty 0
+turn K1 1
+turn K1 3
+wait 40
+tap SAVE
+wait 40
+shot save.png
+tap SAVE
+wait 100
+expect preset 8
+expect dirty 0
+reboot
+wait 900
+expect preset 8
+expect p0 <52
+expect p0 >36
+# SAVE then another button: nothing saved
+tap EDIT
+wait 40
+turn K1 2
+tap SAVE
+wait 40
+tap HOME
+wait 40
+expect dirty 1
+expect preset 8
+# pages
+tap HOME
+wait 40
+tap EDIT
+wait 40
+expect page 1
+tap EDIT
+wait 40
+expect page 2
+tap SEL
+wait 40
+expect page 3
+turn SELECT 1
+wait 40
+expect page 4
+# step recording: a chord, then a single note; then it plays them
+tap REC
+wait 60
+expect page 21
+expect armed 1
+key 7 down 100
+key 11 down 100
+wait 60
+key 7 up
+key 11 up
+wait 60
+key 14 down 100
+wait 60
+key 14 up
+wait 60
+expect seq0 60
+tap REC
+wait 60
+expect armed 0
+expect len 2
+expect step 0
+wait 300
+expect step 1
+shot seq.png
+tap PLAY
+wait 100
+expect step -1
+# MIDI in plays too; a sounding note off again
+wait 3000
+midi 90 30 70
+wait 60
+expect voices >0
+midi 80 30 00
+wait 6000
+expect voices 0

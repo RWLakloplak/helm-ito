@@ -1,0 +1,48 @@
+wait 800
+master 4096
+turn PRESET 1
+wait 1300
+wav hand.wav
+key 7 down 100
+key 14 down 96
+key 16 down 92
+film 12
+key 7 up
+key 14 up
+key 16 up
+film 2
+press SEL
+turn K1 30
+release SEL
+key 7 down 100
+key 14 down 96
+key 16 down 92
+film 14
+key 7 up
+key 14 up
+key 16 up
+film 2
+press SEL
+turn K1 45
+release SEL
+key 7 down 100
+key 14 down 96
+key 16 down 92
+film 22
+key 7 up
+key 14 up
+key 16 up
+film 2
+press SEL
+turn K1 40
+release SEL
+key 7 down 100
+key 14 down 96
+key 16 down 92
+film 22
+key 7 up
+key 14 up
+key 16 up
+film 2
+film 6
+wavstop

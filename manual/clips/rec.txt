@@ -1,0 +1,29 @@
+wait 800
+master 4096
+turn PRESET 1
+wait 1300
+tap SEQ
+wait 100
+wav rec.wav
+tap REC
+film 5
+key 4 down 110
+film 5
+key 4 up
+key 11 down 80
+film 2
+key 11 up
+wait 40
+key 9 down 80
+film 2
+key 9 up
+wait 40
+key 7 down 90
+film 5
+key 7 up
+key 2 down 85
+film 5
+key 2 up
+tap REC
+film 44
+wavstop

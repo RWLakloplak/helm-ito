@@ -1,0 +1,96 @@
+# the pages of settings, each a look from the same dune
+wait 800
+turn PRESET 1
+wait 1300
+key 7 down 110
+wait 30
+tap EDIT
+wait 200
+shot s_touch.png
+key 7 up
+key 9 down 110
+tap EDIT
+wait 300
+shot s_finger.png
+tap SEL
+wait 60
+key 12 down 100
+wait 150
+shot s_strings.png
+tap SEL
+wait 40
+tap SEL
+wait 40
+tap SEL
+wait 40
+turn K2 20
+key 7 down 100
+wait 1500
+shot s_pickup.png
+tap SEL
+wait 400
+shot s_neckfree.png
+tap ENV
+wait 40
+turn K2 10
+turn K3 20
+key 7 up
+key 9 up
+key 12 up
+key 5 down 100
+wait 300
+shot s_tenv.png
+tap ENV
+wait 40
+turn K1 20
+turn K2 -20
+turn K3 -20
+key 9 down 100
+wait 700
+shot s_senv.png
+tap ENV
+wait 40
+key 12 down 100
+wait 700
+shot s_fenv.png
+tap LFO
+wait 700
+shot s_lfo.png
+turn K1 -30
+wait 1500
+shot s_lfo2.png
+tap LFO
+wait 60
+turn K1 10
+turn K2 -10
+turn K3 14
+wait 400
+shot s_under.png
+tap LFO
+wait 60
+turn K2 1
+turn K3 14
+turn K4 4
+wait 400
+shot s_matrix.png
+tap HOME
+wait 1500
+shot wob0.png
+wait 420
+shot wob1.png
+wait 420
+shot wob2.png
+wait 420
+tap FX
+wait 100
+tap HOME
+wait 1500
+shot wob3.png
+tap EDIT
+wait 900
+expect set0_120 >-1
+expect set26_100 >-1
+key 9 down 110
+wait 300
+shot s_noise.png
+key 9 up

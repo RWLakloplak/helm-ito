@@ -1,0 +1,53 @@
+wait 800
+master 4096
+turn PRESET 1
+wait 1300
+press SEL
+turn K2 -58
+release SEL
+wait 600
+wav matter.wav
+key 7 down 105
+key 12 down 101
+film 13
+key 7 up
+key 12 up
+film 2
+press SEL
+turn K2 32
+release SEL
+key 7 down 105
+key 12 down 101
+film 13
+key 7 up
+key 12 up
+film 2
+press SEL
+turn K2 26
+release SEL
+key 7 down 105
+key 12 down 101
+film 13
+key 7 up
+key 12 up
+film 2
+press SEL
+turn K2 26
+release SEL
+key 7 down 105
+key 12 down 101
+film 13
+key 7 up
+key 12 up
+film 2
+press SEL
+turn K2 30
+release SEL
+key 7 down 105
+key 12 down 101
+film 13
+key 7 up
+key 12 up
+film 2
+film 5
+wavstop

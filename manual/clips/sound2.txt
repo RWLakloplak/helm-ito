@@ -1,0 +1,21 @@
+wait 800
+master 4096
+turn PRESET 2
+wait 1300
+wav sound2.wav
+key 4 down 100
+wait 20
+key 9 down 94
+wait 20
+key 12 down 88
+wait 20
+key 16 down 82
+wait 20
+wait 2600
+shot sound2.png
+key 4 up
+key 9 up
+key 12 up
+key 16 up
+wait 900
+wavstop

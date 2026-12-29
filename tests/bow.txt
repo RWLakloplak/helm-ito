@@ -1,0 +1,29 @@
+# the bow: BOWED BLOSSOM keeps sounding while held, silent after; leaning on a key feeds LEAN INTO IT
+wait 800
+turn PRESET -1
+wait 1300
+key 7 down 90
+wait 2500
+expect exc >5
+expect petals >5
+peakreset
+wait 500
+expect peak_db_min -30
+shot bow.png
+key 7 up
+wait 6000
+expect voices 0
+turn PRESET 4
+wait 100
+expect preset 4
+key 7 down 90
+wait 2500
+expect exc <12
+key 7 up
+wait 4000
+key 7 down 90 90
+wait 2500
+expect exc >12
+expect bow >20
+shot lean.png
+key 7 up

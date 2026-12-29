@@ -1,0 +1,23 @@
+wait 800
+master 4096
+turn PRESET 1
+wait 1300
+expect set39_60 >-1
+expect set36_50 >-1
+key 7 down 90
+key 14 down 80
+film 14
+tap LFO
+film 20
+tap HOME
+film 10
+key 7 up
+key 14 up
+key 9 down 95
+tap ENV
+wait 40
+tap ENV
+film 24
+tap HOME
+film 12
+key 9 up

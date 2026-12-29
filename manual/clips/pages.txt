@@ -1,0 +1,312 @@
+wait 800
+master 4096
+turn PRESET 1
+wait 1300
+expect set39_30 >-1
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page00.png
+key 7 up
+key 12 up
+key 16 up
+tap EDIT
+wait 60
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page01.png
+key 7 up
+key 12 up
+key 16 up
+tap EDIT
+wait 60
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page02.png
+key 7 up
+key 12 up
+key 16 up
+tap SEL
+wait 60
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page03.png
+key 7 up
+key 12 up
+key 16 up
+tap SEL
+wait 60
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page04.png
+key 7 up
+key 12 up
+key 16 up
+tap SEL
+wait 60
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page05.png
+key 7 up
+key 12 up
+key 16 up
+tap SEL
+wait 60
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page06.png
+key 7 up
+key 12 up
+key 16 up
+tap SEL
+wait 60
+turn K1 -5
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page07.png
+key 7 up
+key 12 up
+key 16 up
+turn K1 9
+tap ENV
+wait 60
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page08.png
+key 7 up
+key 12 up
+key 16 up
+tap ENV
+wait 60
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page09.png
+key 7 up
+key 12 up
+key 16 up
+tap ENV
+wait 60
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page10.png
+key 7 up
+key 12 up
+key 16 up
+tap LFO
+wait 60
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page11.png
+key 7 up
+key 12 up
+key 16 up
+tap LFO
+wait 60
+turn K1 10
+turn K2 -10
+turn K3 14
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page12.png
+key 7 up
+key 12 up
+key 16 up
+tap LFO
+wait 60
+turn K2 1
+turn K3 14
+turn K4 4
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page13.png
+key 7 up
+key 12 up
+key 16 up
+expect set39_0 >-1
+expect set54_80 >-1
+tap FX
+wait 60
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page14.png
+key 7 up
+key 12 up
+key 16 up
+tap FX
+wait 60
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page15.png
+key 7 up
+key 12 up
+key 16 up
+tap FX
+wait 60
+turn K4 18
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page16.png
+key 7 up
+key 12 up
+key 16 up
+tap FX
+wait 60
+turn K4 18
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page17.png
+key 7 up
+key 12 up
+key 16 up
+tap FX
+wait 60
+turn K4 18
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page18.png
+key 7 up
+key 12 up
+key 16 up
+tap ARP
+wait 60
+tap PLAY
+wait 60
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 900
+shot page19.png
+key 7 up
+key 12 up
+key 16 up
+tap ARP
+wait 60
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 900
+shot page20.png
+key 7 up
+key 12 up
+key 16 up
+tap ARP
+wait 60
+tap PLAY
+wait 60
+tap SEQ
+wait 60
+tap PLAY
+wait 60
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 900
+shot page21.png
+key 7 up
+key 12 up
+key 16 up
+tap SEQ
+wait 60
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 900
+shot page22.png
+key 7 up
+key 12 up
+key 16 up
+tap PLAY
+wait 60
+tap GLO
+wait 60
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page23.png
+key 7 up
+key 12 up
+key 16 up
+tap GLO
+wait 60
+wait 2700
+key 7 down 100
+key 12 down 90
+key 16 down 95
+wait 260
+shot page24.png
+key 7 up
+key 12 up
+key 16 up
+tap GLO
+wait 60
+wait 2700
+key 7 down 80
+midi 90 40 50
+midi 90 45 40
+wait 260
+shot page25.png
+key 7 up
+midi 80 40 00
+midi 80 45 00

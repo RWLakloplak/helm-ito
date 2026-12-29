@@ -1,0 +1,13 @@
+wait 800
+master 4096
+turn PRESET 3
+wait 1300
+tap ARP
+wait 200
+wav weave.wav
+key 0 down 100
+key 7 down 90
+key 12 down 95
+key 16 down 100
+film 66
+wavstop

@@ -1,0 +1,29 @@
+wait 800
+master 4096
+turn PRESET 1
+wait 1300
+key 4 down 90
+film 7
+key 4 up
+key 7 down 70
+film 7
+key 7 up
+key 12 down 100
+film 9
+key 12 up
+key 16 down 80
+film 7
+key 16 up
+key 11 down 75
+film 7
+key 11 up
+key 9 down 95
+film 9
+key 9 up
+key 19 down 85
+film 9
+key 19 up
+key 14 down 70
+film 12
+key 14 up
+film 26

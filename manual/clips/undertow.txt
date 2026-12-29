@@ -1,0 +1,16 @@
+wait 800
+master 4096
+turn PRESET 6
+wait 1300
+tap LFO
+wait 60
+tap LFO
+wait 100
+wav undertow.wav
+key 4 down 90
+key 11 down 90
+film 70
+key 4 up
+key 11 up
+film 6
+wavstop

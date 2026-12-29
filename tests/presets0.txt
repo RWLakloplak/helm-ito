@@ -1,0 +1,79 @@
+# factory sounds 0..3: the same phrase into a WAV each (tests/levels.py measures them)
+wait 800
+master 4096
+turn PRESET -1
+wait 300
+wav preset00.wav
+key 7 down 100
+wait 260
+key 11 down 80
+wait 260
+key 14 down 90
+wait 260
+key 19 down 110
+wait 1160
+shot preset0.png
+key 7 up
+key 11 up
+key 14 up
+key 19 up
+wait 1500
+wavstop
+wait 1200
+turn PRESET 1
+wait 300
+wav preset01.wav
+key 7 down 100
+wait 260
+key 11 down 80
+wait 260
+key 14 down 90
+wait 260
+key 19 down 110
+wait 1160
+shot preset1.png
+key 7 up
+key 11 up
+key 14 up
+key 19 up
+wait 1500
+wavstop
+wait 1200
+turn PRESET 1
+wait 300
+wav preset02.wav
+key 7 down 100
+wait 260
+key 11 down 80
+wait 260
+key 14 down 90
+wait 260
+key 19 down 110
+wait 1160
+shot preset2.png
+key 7 up
+key 11 up
+key 14 up
+key 19 up
+wait 1500
+wavstop
+wait 1200
+turn PRESET 1
+wait 300
+wav preset03.wav
+key 7 down 100
+wait 260
+key 11 down 80
+wait 260
+key 14 down 90
+wait 260
+key 19 down 110
+wait 1160
+shot preset3.png
+key 7 up
+key 11 up
+key 14 up
+key 19 up
+wait 1500
+wavstop
+wait 1200

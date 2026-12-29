@@ -1,0 +1,18 @@
+wait 800
+master 4096
+turn PRESET 1
+wait 1300
+turn K3 60 8
+wait 1500
+wav wind.wav
+key 7 down 80
+key 12 down 80
+key 14 down 80
+key 19 down 80
+film 62
+key 7 up
+key 12 up
+key 14 up
+key 19 up
+film 8
+wavstop

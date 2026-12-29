@@ -1,0 +1,11 @@
+wait 800
+turn PRESET 1
+wait 1300
+expect moon 1
+wait 31000
+key 7 down 90
+key 14 down 80
+wait 300
+shot moon.png
+key 7 up
+key 14 up

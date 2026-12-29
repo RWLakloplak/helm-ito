@@ -1,0 +1,14 @@
+# Helm & Ito's build settings (fm1-base tools/build.py)
+name = "helm-ito"
+id_prefix = "FM-1_77"
+usb_manufacturer = "Helm & Ito"
+usb_product = "Helm & Ito FM-1"
+o2 = ["dsp/eng.c"]
+include = ["dsp"]
+words = "words.tsv"
+font_trim = true
+licence = "MPL-2.0"
+author = "Helm & Ito"
+title = "Helm & Ito"
+description = "Karplus-Strong strings with a real bow for the FM-1, played by four linked gestures, with a dithered coast drawn from the sound itself."
+tags = ["synth"]

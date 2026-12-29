@@ -1,0 +1,17 @@
+wait 800
+master 4096
+wait 1000
+wav sound0.wav
+key 0 down 100
+wait 330
+key 7 down 94
+wait 330
+key 12 down 88
+wait 330
+wait 1500
+shot sound0.png
+key 0 up
+key 7 up
+key 12 up
+wait 900
+wavstop

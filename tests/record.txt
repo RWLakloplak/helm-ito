@@ -1,0 +1,137 @@
+# recording: from the pads, overlapping; from outside keys; a rhythm; while it plays; rests by hand
+wait 800
+turn PRESET 1
+wait 1300
+# legato: keys that overlap are steps of their own, a chord is one
+tap REC
+wait 100
+key 3 down 100
+wait 250
+key 7 down 100
+wait 30
+key 3 up
+wait 220
+key 10 down 100
+wait 30
+key 7 up
+wait 220
+key 12 down 90
+key 15 down 90
+wait 60
+key 10 up
+key 12 up
+key 15 up
+wait 190
+tap REC
+wait 60
+expect armed 0
+expect len 4
+expect beads 15
+expect seq0 56
+expect bpm >112
+expect bpm <128
+expect rate 1
+expect step >-1
+wait 1000
+shot recpads.png
+tap PLAY
+wait 200
+expect step -1
+# outside keys, with a rhythm: long, short short, long, short short: x.xxx.xx on eighths of 200 ms
+tap REC
+wait 100
+midi 90 3C 60
+wait 400
+midi 80 3C 00
+midi 90 40 50
+wait 200
+midi 80 40 00
+midi 90 43 40
+wait 200
+midi 80 43 00
+midi 90 45 70
+wait 400
+midi 80 45 00
+midi 90 43 50
+wait 200
+midi 80 43 00
+midi 90 40 40
+shot recmidi.png
+wait 200
+midi 80 40 00
+tap PLAY
+wait 60
+expect armed 0
+expect seq0 60
+expect len 8
+expect beads 221
+expect bpm >140
+expect bpm <160
+expect step >-1
+wait 1700
+expect voices >0
+# while it plays: into the nearest step, the length stays
+tap REC
+wait 60
+expect armed 1
+midi 90 54 70
+wait 100
+midi 80 54 00
+wait 1500
+tap REC
+wait 60
+expect armed 0
+expect len 8
+expect step >-1
+tap PLAY
+wait 100
+# rests by hand
+tap REC
+wait 60
+tapkey 3 100
+wait 300
+turn SELECT 2
+wait 60
+tapkey 5 100
+wait 300
+tap REC
+wait 60
+expect len 4
+expect beads 9
+tap PLAY
+wait 60
+# looking for the notes: evenly
+tap REC
+wait 60
+tapkey 3 100
+wait 900
+tapkey 5 100
+wait 2100
+tapkey 7 100
+wait 1300
+tapkey 8 100
+wait 500
+tap REC
+wait 60
+expect len 4
+expect beads 15
+tap PLAY
+# nothing played: the old one stays
+wait 100
+tap REC
+wait 100
+tap REC
+wait 100
+expect len 4
+expect step -1
+# it is all there after a restart, and what an earlier version kept is too
+reboot
+wait 900
+expect len 4
+expect beads 15
+expect oldstore3 1
+reboot
+wait 900
+expect len 7
+expect octave 1
+expect preset 2

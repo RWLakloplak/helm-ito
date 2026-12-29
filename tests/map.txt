@@ -1,0 +1,32 @@
+# the map: every button's plot, long names beside it, messages, and how the firefly gets there
+wait 800
+turn PRESET 6
+wait 1200
+key w9 down 120
+key b6 down 120
+wait 400
+shot map0.png
+key w9 up
+key b6 up
+turn PRESET -2
+wait 100
+shot map1.png
+tap HOME
+wait 100
+shot map2.png
+tap GLO
+wait 50
+shot map3.png
+wait 500
+shot map4.png
+tap SAVE
+wait 200
+shot map5.png
+tap HOME
+wait 1500
+turn K2 5
+wait 100
+shot map6.png
+tap ARP
+wait 400
+shot map7.png

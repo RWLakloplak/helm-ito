@@ -1,0 +1,30 @@
+wait 800
+master 4096
+turn PRESET 2
+wait 1300
+tap ARP
+wait 200
+press SEL
+turn K1 -112
+release SEL
+wait 300
+wav fan.wav
+key 4 down 100
+key 9 down 90
+key 12 down 95
+key 16 down 100
+key 21 down 100
+film 20
+press SEL
+turn K1 58
+release SEL
+film 20
+press SEL
+turn K1 30
+release SEL
+film 20
+press SEL
+turn K1 30
+release SEL
+film 22
+wavstop

@@ -1,0 +1,3 @@
+# built by docker/build.sh; the firmware itself goes with a release
+out/
+__pycache__/

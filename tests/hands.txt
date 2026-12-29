@@ -1,0 +1,111 @@
+# the hands: ARP, PLAY, a chord; every knob seen; the ostinato, recorded and played
+wait 800
+turn PRESET 1
+wait 1300
+tap ARP
+wait 200
+shot hands0.png
+expect page 19
+tap PLAY
+wait 100
+key 4 down 100
+key 7 down 90
+key 11 down 95
+key 14 down 100
+wait 700
+expect hands >3
+shot hands1.png
+turn K1 14 12
+wait 1200
+shot hands2.png
+turn K2 -12 12
+wait 1300
+shot hands3.png
+turn K2 28 12
+turn K3 9 12
+wait 1300
+shot hands4.png
+turn K4 12 12
+wait 1400
+shot hands5.png
+turn K4 -40 12
+wait 1400
+shot hands6.png
+tap ARP
+wait 60
+expect page 20
+turn K4 1
+wait 100
+shot time.png
+key 4 up
+key 7 up
+key 11 up
+key 14 up
+wait 1500
+expect voices >0
+turn K4 -1
+wait 4000
+expect voices 0
+tap ARP
+wait 60
+tap PLAY
+wait 100
+# the ostinato: the first phrase is there; then one of your own, as long as you play it
+tap SEQ
+wait 60
+expect page 21
+expect len 8
+shot pond0.png
+tap PLAY
+wait 1200
+shot pond1.png
+turn K1 12 12
+turn K2 24 12
+wait 5000
+shot pond2.png
+turn K3 20 12
+wait 2500
+shot pond3.png
+turn K4 24 12
+wait 1800
+shot pond4.png
+tap PLAY
+wait 100
+tap REC
+wait 200
+shot rec0.png
+tapkey 3 110
+wait 200
+tapkey 7 80
+wait 200
+tapkey 10 90
+wait 200
+key 3 down 100
+key 7 down 100
+wait 80
+key 3 up
+key 7 up
+wait 200
+shot rec1.png
+tapkey 12 70
+wait 100
+tap REC
+wait 200
+expect armed 0
+expect step >-1
+expect seq0 56
+tap PLAY
+wait 60
+expect step -1
+tap SEQ
+wait 100
+turn K1 2
+turn K2 1
+wait 200
+shot phrase.png
+# MIDI reaches them too
+midi B0 18 7F
+midi B0 1F 40
+wait 60
+expect p94 127
+expect p101 64

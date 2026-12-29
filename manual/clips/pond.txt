@@ -1,0 +1,17 @@
+wait 800
+master 4096
+turn PRESET 1
+wait 1300
+tap SEQ
+wait 200
+wav pond.wav
+tap PLAY
+film 28
+turn K1 10 15
+film 14
+turn K2 16 15
+film 16
+turn K3 18 15
+turn K4 14 15
+film 30
+wavstop

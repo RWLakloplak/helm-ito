@@ -1,0 +1,57 @@
+# who comes by, and what the other pages leave behind on the dune
+wait 800
+turn PRESET 1
+wait 1300
+expect visit0 >0
+wait 4500
+key 5 down 90
+wait 200
+shot vcatwalk.png
+wait 6500
+key 14 down 80
+wait 150
+shot vcats.png
+key 5 up
+key 14 up
+expect visit1 >0
+wait 2500
+shot vpairwalk.png
+wait 10000
+key 9 down 90
+key 16 down 80
+wait 300
+shot vpair.png
+key 9 up
+key 16 up
+wait 24000
+shot vpairnap.png
+expect visit2 >0
+wait 2500
+shot vseal.png
+wait 7000
+expect visit3 >0
+wait 2000
+shot vhare.png
+wait 7000
+expect visit5 >0
+wait 6000
+key 3 down 100
+wait 200
+shot vkite.png
+key 3 up
+tap PLAY
+wait 21000
+expect visit7 >0
+wait 5000
+shot vpool.png
+wait 19000
+tap PLAY
+wait 400
+turn K3 60
+wait 1500
+turn K4 30
+key 6 down 110
+wait 900
+shot vstorm.png
+wait 500
+shot vstorm2.png

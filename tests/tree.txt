@@ -1,0 +1,218 @@
+# the FX pages, and the tree they set
+wait 800
+turn PRESET 1
+wait 1300
+expect set52_0 >-1
+expect set55_80 >-1
+expect set54_80 >-1
+expect set53_64 >-1
+wait 700
+key 9 down 95
+key 14 down 80
+wait 250
+shot t_0.png
+key 9 up
+key 14 up
+expect set52_1 >-1
+expect set55_80 >-1
+expect set54_80 >-1
+expect set53_64 >-1
+wait 700
+key 9 down 95
+key 14 down 80
+wait 250
+shot t_1.png
+key 9 up
+key 14 up
+expect set52_2 >-1
+expect set55_80 >-1
+expect set54_80 >-1
+expect set53_64 >-1
+wait 700
+key 9 down 95
+key 14 down 80
+wait 250
+shot t_2.png
+key 9 up
+key 14 up
+expect set52_3 >-1
+expect set55_80 >-1
+expect set54_80 >-1
+expect set53_64 >-1
+wait 700
+key 9 down 95
+key 14 down 80
+wait 250
+shot t_3.png
+key 9 up
+key 14 up
+expect set52_4 >-1
+expect set55_80 >-1
+expect set54_80 >-1
+expect set53_64 >-1
+wait 700
+key 9 down 95
+key 14 down 80
+wait 250
+shot t_4.png
+key 9 up
+key 14 up
+expect set52_5 >-1
+expect set55_80 >-1
+expect set54_80 >-1
+expect set53_64 >-1
+wait 700
+key 9 down 95
+key 14 down 80
+wait 250
+shot t_5.png
+key 9 up
+key 14 up
+expect set52_6 >-1
+expect set55_80 >-1
+expect set54_80 >-1
+expect set53_64 >-1
+wait 700
+key 9 down 95
+key 14 down 80
+wait 250
+shot t_6.png
+key 9 up
+key 14 up
+expect set52_7 >-1
+expect set55_80 >-1
+expect set54_80 >-1
+expect set53_64 >-1
+wait 700
+key 9 down 95
+key 14 down 80
+wait 250
+shot t_7.png
+key 9 up
+key 14 up
+tap FX
+wait 900
+expect set52_1 >-1
+expect set53_0 >-1
+expect set54_20 >-1
+expect set55_20 >-1
+wait 700
+key 9 down 95
+key 14 down 80
+wait 250
+shot t_p0.png
+key 9 up
+key 14 up
+expect set53_127 >-1
+wait 700
+key 9 down 95
+key 14 down 80
+wait 250
+shot t_p1.png
+key 9 up
+key 14 up
+expect set54_127 >-1
+wait 700
+key 9 down 95
+key 14 down 80
+wait 250
+shot t_p2.png
+key 9 up
+key 14 up
+expect set55_127 >-1
+wait 700
+key 9 down 95
+key 14 down 80
+wait 250
+shot t_p3.png
+key 9 up
+key 14 up
+expect set52_5 >-1
+wait 700
+key 9 down 95
+key 14 down 80
+wait 250
+shot t_p4.png
+key 9 up
+key 14 up
+expect set52_2 >-1
+wait 700
+key 9 down 95
+key 14 down 80
+wait 250
+shot t_p5.png
+key 9 up
+key 14 up
+expect set52_6 >-1
+wait 700
+key 9 down 95
+key 14 down 80
+wait 250
+shot t_p6.png
+key 9 up
+key 14 up
+expect set52_4 >-1
+expect set55_0 >-1
+wait 700
+key 9 down 95
+key 14 down 80
+wait 250
+shot t_p7.png
+key 9 up
+key 14 up
+tap FX
+wait 900
+key 9 down 95
+key 14 down 80
+wait 350
+shot t_blos.png
+key 9 up
+key 14 up
+tap FX
+wait 60
+expect set74_90 >-1
+expect set72_90 >-1
+expect set77_90 >-1
+expect set76_100 >-1
+expect set75_120 >-1
+expect set81_100 >-1
+expect set79_80 >-1
+wait 900
+key 9 down 95
+key 14 down 80
+wait 900
+shot t_chorus.png
+key 9 up
+key 14 up
+tap FX
+wait 60
+expect set74_90 >-1
+expect set72_90 >-1
+expect set77_90 >-1
+expect set76_100 >-1
+expect set75_120 >-1
+expect set81_100 >-1
+expect set79_80 >-1
+wait 900
+key 9 down 95
+key 14 down 80
+wait 900
+shot t_delay.png
+key 9 up
+key 14 up
+tap FX
+wait 60
+expect set74_90 >-1
+expect set72_90 >-1
+expect set77_90 >-1
+expect set76_100 >-1
+expect set75_120 >-1
+expect set81_100 >-1
+expect set79_80 >-1
+wait 900
+key 9 down 95
+key 14 down 80
+wait 900
+shot t_reverb.png
+key 9 up
+key 14 up

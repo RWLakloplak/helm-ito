@@ -1,0 +1,31 @@
+wait 800
+master 4096
+turn PRESET 1
+wait 1300
+expect visit1 >0
+expect visit0 >=0
+wait 14000
+wav evening.wav
+key 2 down 80
+film 6
+key 9 down 70
+film 6
+key 14 down 85
+film 8
+key 16 down 75
+film 8
+key 13 down 80
+film 10
+key 14 up
+key 16 up
+key 6 down 80
+film 10
+key 9 up
+key 18 down 122
+film 16
+key 2 up
+key 6 up
+key 13 up
+key 18 up
+film 8
+wavstop

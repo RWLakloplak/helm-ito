@@ -1,0 +1,164 @@
+# every setting is somewhere on HOME, sounding or not
+wait 800
+turn PRESET 1
+wait 1300
+key 9 down 95
+key 14 down 80
+wait 350
+shot h_base.png
+key 9 up
+key 14 up
+expect set81_110 >-1
+expect set79_100 >-1
+expect set80_90 >-1
+wait 900
+key 9 down 95
+key 14 down 80
+wait 350
+shot h_mist.png
+key 9 up
+key 14 up
+expect set81_0 >-1
+wait 900
+key 9 down 95
+key 14 down 80
+wait 350
+shot h_none.png
+key 9 up
+key 14 up
+expect set77_90 >-1
+expect set76_100 >-1
+expect set75_122 >-1
+wait 900
+key 9 down 95
+key 14 down 80
+wait 1500
+shot h_delay.png
+key 9 up
+key 14 up
+expect set77_0 >-1
+wait 900
+key 9 down 95
+key 14 down 80
+wait 350
+shot h_nodelay.png
+key 9 up
+key 14 up
+expect set36_52 >-1
+expect set39_110 >-1
+expect set37_0 >-1
+wait 900
+key 9 down 95
+key 14 down 80
+wait 350
+shot h_lfo.png
+wait 100
+shot h_wave0.png
+wait 100
+shot h_wave1.png
+key 9 up
+key 14 up
+expect set37_2 >-1
+wait 900
+key 9 down 95
+key 14 down 80
+wait 350
+shot h_lfosaw.png
+key 9 up
+key 14 up
+expect set39_0 >-1
+expect set37_0 >-1
+wait 900
+key 9 down 95
+key 14 down 80
+wait 350
+shot h_nolfo.png
+key 9 up
+key 14 up
+expect set74_110 >-1
+expect set72_110 >-1
+wait 900
+key 9 down 95
+key 14 down 80
+wait 350
+shot h_chorus.png
+key 9 up
+key 14 up
+expect set74_0 >-1
+wait 900
+key 9 down 95
+key 14 down 80
+wait 350
+shot h_nochor.png
+key 9 up
+key 14 up
+expect set90_36 >-1
+wait 900
+key 9 down 95
+key 14 down 80
+wait 350
+shot h_brush.png
+key 9 up
+key 14 up
+expect set90_80 >-1
+wait 900
+key 9 down 95
+key 14 down 80
+wait 1500
+shot h_bow.png
+key 9 up
+key 14 up
+expect set90_124 >-1
+wait 900
+key 9 down 95
+key 14 down 80
+wait 350
+shot h_breath.png
+key 9 up
+key 14 up
+expect set90_0 >-1
+wait 900
+key 9 down 95
+key 14 down 80
+wait 350
+shot h_pluck.png
+key 9 up
+key 14 up
+expect set28_70 >-1
+expect set29_70 >-1
+expect set30_60 >-1
+expect set31_90 >-1
+wait 900
+key 9 down 95
+key 14 down 80
+wait 350
+shot h_env.png
+key 9 up
+key 14 up
+expect set93_100 >-1
+wait 900
+key 9 down 95
+key 14 down 80
+wait 350
+shot h_fray.png
+key 9 up
+key 14 up
+expect set93_0 >-1
+expect moon 1
+wait 14000
+shot h_dusk.png
+wait 17000
+key 9 down 95
+key 14 down 80
+wait 350
+shot h_moon.png
+key 9 up
+key 14 up
+expect moon 1
+wait 31000
+key 9 down 95
+key 14 down 80
+wait 350
+shot h_sun.png
+key 9 up
+key 14 up

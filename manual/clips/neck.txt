@@ -1,0 +1,38 @@
+wait 800
+master 4096
+turn PRESET 1
+wait 1300
+turn K3 -40
+tap SEL
+wait 60
+tap SEL
+wait 60
+tap SEL
+wait 60
+tap SEL
+wait 60
+tap SEL
+wait 60
+turn K1 -5
+turn K2 12
+wait 3500
+wav neck.wav
+key 2 down 90
+film 3
+key 9 down 85
+film 3
+key 14 down 95
+film 14
+key 16 down 90
+film 12
+key 16 up
+film 12
+key 11 down 90
+film 12
+key 11 up
+film 12
+key 2 up
+key 9 up
+key 14 up
+film 8
+wavstop

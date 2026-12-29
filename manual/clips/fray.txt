@@ -1,0 +1,101 @@
+wait 800
+master 4096
+turn PRESET 1
+wait 1300
+wav fray.wav
+key 7 down 105
+key 14 down 101
+film 4
+key 7 up
+key 14 up
+key 11 down 105
+film 4
+key 11 up
+key 16 down 105
+film 4
+key 16 up
+key 19 down 105
+film 4
+key 19 up
+key 14 down 105
+film 4
+key 14 up
+press SEL
+turn K4 35
+release SEL
+key 7 down 105
+key 14 down 101
+film 4
+key 7 up
+key 14 up
+key 11 down 105
+film 4
+key 11 up
+key 16 down 105
+film 4
+key 16 up
+key 19 down 105
+film 4
+key 19 up
+key 14 down 105
+film 4
+key 14 up
+key 11 down 105
+film 4
+key 11 up
+press SEL
+turn K4 40
+release SEL
+key 7 down 105
+key 14 down 101
+film 4
+key 7 up
+key 14 up
+key 11 down 105
+film 4
+key 11 up
+key 16 down 105
+film 4
+key 16 up
+key 19 down 105
+film 4
+key 19 up
+key 14 down 105
+film 4
+key 14 up
+key 11 down 105
+film 4
+key 11 up
+key 7 down 105
+key 14 down 101
+film 4
+key 7 up
+key 14 up
+key 11 down 105
+film 4
+key 11 up
+press SEL
+turn K4 38
+release SEL
+key 7 down 105
+key 14 down 101
+film 4
+key 7 up
+key 14 up
+key 11 down 105
+film 4
+key 11 up
+key 16 down 105
+film 4
+key 16 up
+key 19 down 105
+film 4
+key 19 up
+key 14 down 105
+film 4
+key 14 up
+key 11 down 105
+film 4
+key 11 up
+film 6
+wavstop
