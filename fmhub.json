@@ -1,0 +1,9 @@
+{
+  "what": "A string synth you pluck, brush, bow or breathe on, by turning one knob. Four linked gestures, few-string bends, arpeggiating hands and a wandering ostinato. The screen is a dithered Dutch coast at dusk, drawn live from the sound: waves are the LFO, mist the reverb, the tree the body.",
+  "author": "RWLakloplak",
+  "kinds": ["synth"],
+  "cheat": "https://rwlakloplak.github.io/helm-ito/manual/",
+  "image": "docs/card.png",
+  "color": "#F2A65A",
+  "sounds": "own: recordings of this synth itself, for its manual. The firmware carries no samples."
+}

@@ -10,7 +10,8 @@ the sound. It began as a layout after FL Studio's Sakura (touch → string → b
 
 **Install it:** see "Put it on the FM-1". **What is tested**, and what is not, is under that name.
 
-**The manual:** open `manual/index.html`. It explains every feature, with filmed screens and recordings.
+**[Read the manual](https://rwlakloplak.github.io/helm-ito/manual/)**. It explains every feature, with filmed screens and recordings. (Offline: open
+`manual/index.html`.)
 
 ## Try it first, without flashing
 
@@ -155,13 +156,14 @@ There is no Bluetooth and no external MIDI clock.
 
 ## Put it on the FM-1
 
-This replaces the firmware that is on it, at your own risk. Sounds and projects saved there may be lost.
+This replaces the firmware that is on it, at your own risk. Sounds and projects saved there may be lost,
+and Helm & Ito cannot read those of other firmwares.
 
 1. Back up your projects and presets.
 2. Know your way back first: have M-VAVE's official firmware and updater ready.
 3. Check which firmware is on it. If it is M-VAVE's **Open** firmware (it reports `FM1_OFFICIAL_OPEN` or
    `FM1_COMMUNITY_…`), put the stock firmware back first: the installer refuses to go over it.
-4. Download `helm-ito.fwsc` from this project's Releases. In the folder where you put it, get the installer, which is part of
+4. Download the newest `.fwsc` from this project's Releases. In the folder where you put it, get the installer, which is part of
    fm1-base (you need Git and Python):
 
 ```powershell
@@ -181,7 +183,7 @@ python fm1-base\tools\fm1_install.py --info
 6. Install. It shows the package and the device, and asks before it writes:
 
 ```powershell
-python fm1-base\tools\fm1_install.py helm-ito.fwsc
+python fm1-base\tools\fm1_install.py helm-ito-1.0.1.fwsc
 ```
 
 Keep it powered and connected until it restarts. If it is cut off, run step 6 again: it finishes the write.
@@ -220,7 +222,8 @@ makes the browser version, and
 docker run --rm --network none -v "${PWD}:/src" fm1-dev sh /src/docker/build.sh device
 ```
 
-makes `out\helm-ito.fwsc`. (`build.ps1` does the same, where Windows allows scripts to run.)
+makes `out\helm-ito.fwsc`. For a version to share, use `release 1.0.1` instead of `device`: it gets that number in its name and
+its identity (`FM-1_4356` and the version). (`build.ps1` does the same, where Windows allows scripts to run.)
 
 Good first changes:
 

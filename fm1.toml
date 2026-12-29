@@ -1,6 +1,6 @@
 # Helm & Ito's build settings (fm1-base tools/build.py)
 name = "helm-ito"
-id_prefix = "FM-1_77"
+id_prefix = "FM-1_4356"      # its own number on every FM-1: HELM on a phone's keys
 usb_manufacturer = "Helm & Ito"
 usb_product = "Helm & Ito FM-1"
 o2 = ["dsp/eng.c"]
@@ -8,7 +8,12 @@ include = ["dsp"]
 words = "words.tsv"
 font_trim = true
 licence = "MPL-2.0"
-author = "Helm & Ito"
+author = "RWLakloplak"
 title = "Helm & Ito"
+tagline = "a string synth on a Dutch coast"
+repo = "https://github.com/RWLakloplak/helm-ito"
+install = "https://github.com/RWLakloplak/helm-ito/releases"
+site = "https://rwlakloplak.github.io/helm-ito/manual/"
+screenshot = "docs/card.png"
 description = "Karplus-Strong strings with a real bow for the FM-1, played by four linked gestures, with a dithered coast drawn from the sound itself."
 tags = ["synth"]
