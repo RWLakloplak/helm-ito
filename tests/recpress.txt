@@ -1,0 +1,30 @@
+# a short press on REC records and erases nothing, at an even millisecond and at an odd one; held, it clears
+wait 800
+expect beads >0
+tap REC
+wait 101
+expect armed 1
+expect beads >0
+tap REC
+wait 100
+expect armed 0
+expect beads >0
+wait 51
+tap REC
+wait 100
+expect armed 1
+expect beads >0
+tap REC
+wait 151
+tap REC
+wait 101
+expect armed 1
+expect beads >0
+tap REC
+wait 100
+press REC
+wait 1400
+release REC
+wait 50
+expect armed 0
+expect beads 0

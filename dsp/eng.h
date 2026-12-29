@@ -15,6 +15,11 @@ typedef struct { uint8_t note[4], vel; } step_t;
 typedef struct { step_t step[NSTEP]; uint8_t len, gate, rate, rsv; uint16_t lock; } seq_t;     /* rate: a DIV24; lock: a bit for each step that never drifts */
 extern seq_t eng_seq;
 
+#ifdef ENG_FOLLOW                           /* not on the FM-1: a host's song, as it stands at the next control step. bpm 0: there is none */
+typedef struct { float bpm; int playing; double beat; } eng_song_t;
+extern eng_song_t eng_song;
+#endif
+
 void eng_init(void);
 void eng_panic(void);                       /* silence at once */
 void eng_render(int32_t *lr, uint32_t n, uint32_t gain_q12);

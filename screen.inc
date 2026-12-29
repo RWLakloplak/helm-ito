@@ -255,6 +255,9 @@ static void env_hill(uint32_t k)
         env_soft[k][x] = (uint8_t)b;
     }
 }
+#ifndef HILL_FOOT                            /* how much of the envelope the far hill takes where it is h high (hanami-vibe: it runs out softly) */
+#define HILL_FOOT(h) 1.0f
+#endif
 static void glide_to(float *v, float to, float dt) { *v += (to - *v) * fm_minf(1.0f, dt * 6.0f); if (fm_fabsf(to - *v) < 0.03f) *v = to; }
 static void look(float dt)
 {
@@ -291,7 +294,7 @@ static void look(float dt)
         int32_t w = x + cam.p, q1 = clamp(6 + (w - 46) * 104 / 72, 0, LW - 1), q0 = clamp(6 + (w - 30) * 104 / 92, 0, LW - 1), q2 = clamp(6 + (w - 22) * 104 / 74, 0, LW - 1);
         float h1 = 0.62f * (float)(47 - wd.far[w]), h2 = 0.5f * (float)wd.back[w], n0, up = 44.0f * (1.0f / 255.0f), y;
         if (h1 > 0.0f)
-            h1 += (float)env_soft[1][q1] * (11.0f / 255.0f);
+            h1 += (float)env_soft[1][q1] * (11.0f / 255.0f) * HILL_FOOT(h1);
         h2 += (float)env_soft[2][q2] * (9.0f / 255.0f);
         h1 += ((float)env_raw[1][x] * up - h1) * cam.e[1];
         h1 *= 1.0f - 0.8f * cam.e[2];

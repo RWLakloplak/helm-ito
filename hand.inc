@@ -49,9 +49,11 @@ static const hw_glyph_t hw_glyph[95] = {
     {607,7,7,{0,18,18,0,0,255}},{614,7,7,{19,35,17,0,0,255}},{621,6,7,{0,35,50,0,0,255}},{0,0,4,{255,255,255,255,255,255}},
     {0,0,4,{255,255,255,255,255,255}},{0,0,4,{255,255,255,255,255,255}},{0,0,4,{255,255,255,255,255,255}}};
 
+#ifndef HW_W                                  /* a bigger screen asks for bigger words */
 #define HW_W 176                              /* the longest word, px */
 #define HW_H 26
 #define HW_BASE 20                            /* the baseline's row in it */
+#endif
 static uint8_t hw_cov[HW_H][HW_W];              /* in ordinary RAM: the pool is the strings' */
 
 enum { HW_SCRIBBLE, HW_ETCH, HW_GROW };

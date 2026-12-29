@@ -965,7 +965,7 @@ static void input(void)
             }
         }
     }
-    if (ui.rec_t && now - ui.rec_t > 1200u) {           /* REC held: an empty sequence */
+    if (ui.rec_t && (int32_t)(now - ui.rec_t) > 1200) { /* REC held: an empty sequence. (rec_t may be 1 ms ahead: | 1u) */
         ui.rec_t = 0;
         eng_play(0);
         ui.armed = 0;

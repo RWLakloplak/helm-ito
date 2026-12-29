@@ -473,7 +473,24 @@ static uint32_t nheld, kd[4], h_count, h_left, h_was;
 static float h_t[2], h_int, h_acc;
 static volatile uint8_t seq_on;
 static volatile int8_t seq_pos = -1;
+#ifdef ENG_FOLLOW                           /* under a host with a song of its own (hanami-vibe): its tempo, and its beats */
+eng_song_t eng_song;
+static float quarter(void) { return ENG_FS * 60.0f / (eng_song.bpm > 1.0f ? eng_song.bpm : (float)(40u + eng_p[P_TEMPO])); }
+static float on_grid(float left, float step)            /* frames left to a step, drawn to the nearest line of the song's grid */
+{
+    double x;
+    float d;
+    if (!eng_song.playing || eng_song.bpm <= 1.0f)
+        return left;
+    x = eng_song.beat * (double)quarter() / (double)step;
+    d = left - (1.0f - (float)(x - (double)(int64_t)x)) * step;
+    return left - (d - step * fm_floorf(d / step + 0.5f));
+}
+#define ON_START(step) (eng_song.playing && eng_song.bpm > 1.0f ? 0.45f * (step) : 0.0f)       /* the line ahead, or one only just gone */
+#else
+#define ON_START(step) 0.0f
 static float quarter(void) { return ENG_FS * 60.0f / (float)(40u + eng_p[P_TEMPO]); }   /* frames */
+#endif
 static float r01(void) { return rnd() * 0.5f + 0.5f; }
 
 static int near_step(void);
@@ -625,6 +642,9 @@ static void hands(void)
         h_count = h_left = 0;
         h_acc = 0.5f;
     }
+#ifdef ENG_FOLLOW
+    h_t[0] = on_grid(h_t[0], quarter() * (float)DIV24[eng_p[P_ARATE] % NDIV] / 24.0f);
+#endif
     if ((h_t[0] -= (float)CTL) <= 0.0f) {
         h_int = stroke_len(two ? (n + 1u) / 2u : n);
         stroke(0, h_int);
@@ -740,7 +760,10 @@ static void ostinato(void)
         return;
     }
     if (seq_pos < 0)
-        seq_t_ = 0.0f;
+        seq_t_ = ON_START(step);
+#ifdef ENG_FOLLOW
+    seq_t_ = on_grid(seq_t_, step);
+#endif
     if ((seq_t_ -= (float)CTL) > 0.0f)
         return;
     seq_t_ += step;
@@ -1597,12 +1620,19 @@ void eng_render(int32_t *lr, uint32_t n, uint32_t gain_q12)
         panic_done = panic_req;
         clear_all();
     }
+#ifdef ENG_FOLLOW                           /* called a control step at a time there: this still once in 256 frames */
+    static uint32_t part;
+    if ((part++ & 7u) == 0u) {
+#endif
     for (i = 0; i < P_N; i++) {             /* 25 ms behind the knob; there at once with a new sound */
         float d = (float)eng_p[i] - P[i];
         P[i] = snap_done != snap_req || fm_fabsf(d) < 0.03f ? (float)eng_p[i] : P[i] + d * 0.22f;
     }
     snap_done = snap_req;
     body_ctl();
+#ifdef ENG_FOLLOW
+    }
+#endif
     for (done = 0; done + CTL <= n; done += CTL, lr += 2u * CTL) {
         float L[CTL] = {0}, R[CTL] = {0}, pk = 0.0f;
         while (ev_r != ev_w) {
